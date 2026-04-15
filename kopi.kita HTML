@@ -1,0 +1,97 @@
+# profile
+description about my web
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenangan Senja</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">kenangansenja<span>.</span></div>
+        <ul class="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="home">
+        <div class="text">
+            <h1>Mari Nikmati<br>Secangkir <span>Kopi</span></h1>
+            <p> Lebih dari sekadar kafein dan aroma; ia adalah jembatan antara pikiran yang lelah dan inspirasi yang baru saja terbangun dalam pekatnya tradisi."</p>
+            <button>Beli Sekarang</button>
+        </div>
+        <div class="bg-home"></div>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section id="tentang" class="tentang">
+        <h2>Tentang <span>Kami</span></h2>
+        <div class="content">
+            <img src="photo-1497515114629-f71d768fd07c.jpeg" alt="coffee">
+            <div class="text">
+                <h3>Kenapa memilih kopi kami?</h3>
+                <p>Memilih kopi kami bukan sekadar memenuhi kebutuhan kafein, melainkan tentang mengambil jeda berkualitas. Kami merancang setiap sajian untuk memberikan ketenangan jiwa melalui aroma yang memikat dan tekstur yang lembut, menciptakan ruang bagi Anda untuk kembali fokus dan terinspirasi."</p>
+            
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu-kami">
+        <h2>Menu <span>Kami</span></h2>
+        <p>Berikut adalah menu yg bisa saya sajikan untuk anda </p>
+        <div class="list-menu">
+            <div class="card">
+                <img src="photo-1497515114629-f71d768fd07c.jpeg" alt="">
+                <h4>Espresso</h4>
+                <p>IDR 15K</p>
+            </div>
+
+            <div class="card">
+                <img src="photo-1497515114629-f71d768fd07c.jpeg" alt="">
+                <h4>Espresso</h4>
+                <p>IDR 15K</p>
+            </div>
+
+            <div class="card">
+                <img src="photo-1497515114629-f71d768fd07c.jpeg" alt="">
+                <h4>Espresso</h4>
+                <p>IDR 15K</p>
+            </div>
+
+            <div class="card">
+                <img src="photo-1497515114629-f71d768fd07c.jpeg"" alt="">
+                <h4>Espresso</h4>
+                <p>IDR 15K</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="kontak">
+        <h2>Kontak <span>Kami</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis provident.</p>
+
+        <div class="kontak-box">
+            <iframe src="https://maps.app.goo.gl/CMiikCp836ikS7qm7"></iframe>
+
+            <form>
+                <input type="text" placeholder="nama">
+                <input type="email" placeholder="email">
+                <input type="number" placeholder="no hp">
+                <button>Kirim</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>
